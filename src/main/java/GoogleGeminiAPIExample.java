@@ -15,7 +15,7 @@ public class GoogleGeminiAPIExample {
     static final String MODEL_NAME = "gemini-2.5-flash-lite";
 
     // My api key... OH NO!!!!! DONT STEAL PLZ!!!!
-    static final String API_KEY = "AIzaSyDPIaJi8kdViatWLfh5Fsf-4d8BU-7BNJ4";
+    static final String API_KEY = "";
     static StringBuilder apiUrl; // The API url's a bit complex so I build it in main
 
     // Our HttpClient that we initialize later
